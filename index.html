@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#8b1e2d">
+  <title>宴会座位查询</title>
+  <style>
+    :root{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#2b2523;background:#f7f4f1;font-synthesis:none;text-rendering:optimizeLegibility}*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:0 20px 42px}.hero{position:relative;overflow:hidden;text-align:center;margin:0 -20px 28px;padding:48px 18px 42px;color:white;background:linear-gradient(135deg,#701827,#a83b45);border-radius:0 0 28px 28px}.eyebrow{font-size:12px;letter-spacing:4px;opacity:.85}.title{margin:14px 0 0;font-size:clamp(28px,6vw,38px);letter-spacing:3px}.subtitle{margin:12px 0 0;font-size:15px;opacity:.9}.decor{position:absolute;right:7%;bottom:-25px;font-size:100px;opacity:.12}.panel{width:min(100%,620px);margin:auto;padding:26px;background:#fff;border-radius:20px;box-shadow:0 10px 36px #41231e12}.field-label{display:block;margin-bottom:10px;font-size:15px;font-weight:650}.name-input{width:100%;height:52px;padding:0 15px;border:1px solid #e9dfda;border-radius:11px;background:#fffefd;font:inherit;font-size:16px;outline:none}.name-input:focus{border-color:#a83b45;box-shadow:0 0 0 3px #a83b451c}.search-btn{width:100%;height:52px;margin-top:15px;border:0;border-radius:11px;color:#fff;background:#8b1e2d;font:inherit;font-size:16px;font-weight:650;cursor:pointer}.search-btn:hover{background:#701827}.error{margin-top:14px;color:#b42318;font-size:14px}.roster{margin-top:22px;border-top:1px solid #eee5e0;padding-top:18px}.roster summary{cursor:pointer;color:#8b1e2d;font-weight:650}.roster-info{margin:8px 0 12px;color:#8d7b75;font-size:13px}.roster-tools{display:flex;gap:10px;align-items:center;margin:12px 0}.roster-search{flex:1;min-width:0;height:42px;padding:0 12px;border:1px solid #e9dfda;border-radius:9px;font:inherit}.roster-count{white-space:nowrap;color:#8d7b75;font-size:12px}.roster-wrap{max-height:440px;overflow:auto;border:1px solid #eee5e0;border-radius:10px}.roster-table{width:100%;border-collapse:collapse;font-size:13px}.roster-table th,.roster-table td{padding:9px 10px;border-bottom:1px solid #f0e9e5;text-align:left}.roster-table th{position:sticky;top:0;background:#fbf5f2;color:#6f5550}.roster-table tr:last-child td{border-bottom:0}.results{margin-top:26px}.result-heading{margin:0 0 12px;font-size:17px}.result-card{margin-bottom:12px;padding:19px;border:1px solid #eedbd4;border-radius:15px;background:#fbf5f2;text-align:center}.guest-name{color:#6f5550}.seat-label{margin-top:10px;color:#927c75;font-size:13px}.table-number{margin-top:3px;color:#8b1e2d;font-size:44px;font-weight:800;line-height:1.2}.seat-note{margin-top:6px;color:#6f5550;font-size:14px}.duplicate-tip{padding:13px;border-radius:10px;background:#fff8e6;color:#806018;font-size:13px;line-height:1.6}.map-heading{margin:28px 0 13px}.map-title{font-size:19px;font-weight:700}.map-caption{margin-top:5px;color:#9a8982;font-size:13px}.hall{padding:18px 12px 15px;border:1px solid #e9ded8;border-radius:15px;background:#fbf8f5}.stage{width:66%;margin:0 auto 17px;padding:10px 0;border-radius:8px;background:#8b1e2d;color:#fff;text-align:center;font-size:13px;letter-spacing:1px}.map-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px 6px}.table-cell{min-height:70px;display:flex;flex-direction:column;align-items:center;justify-content:center}.table-circle{width:52px;height:52px;display:grid;place-items:center;border:2px solid #cdbcb4;border-radius:50%;background:#fff}.table-text{color:#65534d;font-size:11px;font-weight:650}.table-highlight .table-circle{border:3px solid #8b1e2d;background:#8b1e2d;box-shadow:0 0 0 6px #8b1e2d20}.table-highlight .table-text{color:#fff;font-weight:800}.you-marker{margin-top:6px;padding:3px 8px;border-radius:20px;background:#f5e3e1;color:#8b1e2d;font-size:11px;font-weight:700}.entrance{width:54%;margin:18px auto 0;padding:8px 0;border:1px dashed #bca9a0;border-radius:7px;color:#8c7971;text-align:center;font-size:12px}.map-legend{display:flex;justify-content:center;gap:25px;margin-top:16px;color:#806f68;font-size:12px}.legend-item{display:flex;align-items:center;gap:7px}.legend-dot{width:12px;height:12px;border-radius:50%}.selected{background:#8b1e2d}.normal{border:1px solid #cdbcb4;background:white}.map-disclaimer{margin-top:13px;color:#a99a94;text-align:center;font-size:11px;line-height:1.6}.footer{margin:30px auto 0;color:#8d7b75;text-align:center;font-size:14px}.footer-small{margin-top:8px;color:#b3a49d;font-size:10px;letter-spacing:1px}@media(min-width:700px){body{padding-top:0}.hero{padding-top:56px;padding-bottom:48px}.panel{padding:32px}.hall{padding:22px 28px}.map-grid{gap:20px 14px}}
+    @media(max-width:380px){body{padding-right:12px;padding-left:12px}.hero{margin-right:-12px;margin-left:-12px}.panel{padding:20px}.roster-table{font-size:12px}.roster-table th,.roster-table td{padding:8px 6px}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="eyebrow">WELCOME · 欢迎莅临</div><h1 class="title">宴会座位查询</h1><p class="subtitle">输入姓名，查看您的桌位与宴会厅位置</p><span class="decor" aria-hidden="true">✦</span></header>
+  <main class="panel">
+    <form id="search-form" novalidate>
+      <label class="field-label" for="guest-name">宾客姓名</label>
+      <input class="name-input" id="guest-name" name="name" autocomplete="name" placeholder="请输入您的姓名">
+      <button class="search-btn" type="submit">查询我的座位</button>
+      <div class="error" id="error" role="alert" aria-live="polite"></div>
+    </form>
+    <details class="roster" id="roster">
+      <summary>查看当前名单（350 人）</summary>
+      <p class="roster-info">以下为网页内置的演示名单。正式使用前请替换为真实宾客信息。</p>
+      <div class="roster-tools"><input class="roster-search" id="roster-filter" type="search" placeholder="按姓名、桌号或座位号筛选"><span class="roster-count" id="roster-count"></span></div>
+      <div class="roster-wrap"><table class="roster-table"><thead><tr><th>序号</th><th>姓名</th><th>桌号</th><th>座位号</th></tr></thead><tbody id="roster-body"></tbody></table></div>
+    </details>
+    <section class="results" id="results" aria-live="polite" hidden></section>
+  </main>
+  <footer class="footer">如有疑问，请联系现场工作人员<div class="footer-small">祝您用餐愉快 · HAVE A WONDERFUL EVENING</div></footer>
+  <script>
+    // 示例名单：正式使用前请替换为真实名单。table 应与桌位布局中的桌号一致。
+    const names = [
+      '张伟','王芳','李娜','刘洋','陈静','杨磊','赵敏','黄勇','周婷','吴刚',
+      '徐丽','孙浩','胡娟','朱杰','高洁','林涛','何梅','郭强','马丽','罗军',
+      '梁爽','宋凯','郑敏','谢峰','韩雪','唐伟','冯静','于洋','董超','萧雨',
+      '程亮','曹颖','袁野','邓华','许晨','傅琳','沈阳','曾敏','彭宇','吕倩',
+      '苏明','卢静','蒋涛','蔡琳','贾鹏','丁宁','魏然','薛佳','叶青','阎峰'
+    ];
+    // 350 位演示宾客，按 35 桌、每桌 10 个座位分配。请正式使用前换成真实名单。
+    const guests = Array.from({length:350},(_,i)=>({
+      name: names[i % names.length] + (i >= names.length ? `（${Math.floor(i/names.length)+1}）` : ''),
+      table: `${Math.floor(i/10)+1}号桌`,
+      seat: `${String.fromCharCode(65 + Math.floor((i%10)/5))}${(i%5)+1}`
+    }));
+    const tableOrder = Array.from({length:35},(_,i)=>`${i+1}号桌`);
+    const form=document.querySelector('#search-form'), input=document.querySelector('#guest-name'), error=document.querySelector('#error'), results=document.querySelector('#results');
+    const rosterFilter=document.querySelector('#roster-filter'), rosterBody=document.querySelector('#roster-body'), rosterCount=document.querySelector('#roster-count');
+    const normalize=s=>String(s||'').replace(/\s+/g,'').toLowerCase();
+    function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+    function render(matches){
+      const matchedTables=matches.map(g=>normalize(g.table));
+      const cards=matches.map(g=>`<article class="result-card"><div class="guest-name">${escapeHtml(g.name)}</div><div class="seat-label">您的桌位</div><div class="table-number">${escapeHtml(g.table)}</div>${g.seat?`<div class="seat-note">座位号：${escapeHtml(g.seat)}</div>`:''}${g.note?`<div class="seat-note">${escapeHtml(g.note)}</div>`:''}</article>`).join('');
+      const tables=tableOrder.map((label,i)=>{const hit=matchedTables.includes(normalize(label));return `<div class="table-cell${hit?' table-highlight':''}"><div class="table-circle"><span class="table-text">${i+1}号桌</span></div>${hit?'<span class="you-marker">您在这里</span>':''}</div>`}).join('');
+      results.innerHTML=`<h2 class="result-heading">查询结果</h2>${cards}${matches.length>1?'<div class="duplicate-tip">找到多个同名宾客，请根据座位号或备注确认您的位置。</div>':''}<div class="map-heading"><div class="map-title">宴会厅座位图</div><div class="map-caption">35 桌示意布局 · 每桌按 10 人估算，可容纳约 350 人</div></div><div class="hall"><div class="stage">主舞台 / STAGE</div><div class="map-grid">${tables}</div><div class="entrance">入口 / ENTRANCE</div></div><div class="map-legend"><div class="legend-item"><span class="legend-dot selected"></span>您的桌位</div><div class="legend-item"><span class="legend-dot normal"></span>其他桌位</div></div><div class="map-disclaimer">示意图仅用于指引桌位方向，实际布局请以宴会厅现场安排为准。</div>`;
+      results.hidden=false;
+    }
+    function renderRoster(){
+      const q=normalize(rosterFilter.value);
+      const rows=guests.map((g,i)=>({g,i})).filter(({g})=>!q||[g.name,g.table,g.seat].some(value=>normalize(value).includes(q)));
+      rosterBody.innerHTML=rows.map(({g,i})=>`<tr><td>${i+1}</td><td>${escapeHtml(g.name)}</td><td>${escapeHtml(g.table)}</td><td>${escapeHtml(g.seat||'—')}</td></tr>`).join('');
+      rosterCount.textContent=`显示 ${rows.length} / ${guests.length} 人`;
+    }
+    renderRoster();
+    rosterFilter.addEventListener('input',renderRoster);
+    form.addEventListener('submit',event=>{event.preventDefault();const keyword=normalize(input.value);error.textContent='';results.hidden=true;if(!keyword){error.textContent='请输入姓名后再查询。';return}const matches=guests.filter(g=>normalize(g.name)===keyword);if(!matches.length){error.textContent='暂未找到该姓名，请检查是否输入正确，或联系现场工作人员。';return}render(matches)});
+    input.addEventListener('input',()=>{error.textContent='';results.hidden=true});
+  </script>
+</body>
+</html>
